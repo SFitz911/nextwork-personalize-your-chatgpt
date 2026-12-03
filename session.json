@@ -1,0 +1,43 @@
+{
+ "title": "Making the assistant know me (local stand-in)",
+ "out": "docs/transcript.md",
+ "note": "This stands in for the vendor's chat app. The prompts are my own words, written for a made-up person; none are copied from the guide.",
+ "steps": [
+  {
+   "heading": "Before any settings"
+  },
+  {
+   "say": "I'm stuck on what to learn next for work. Any ideas?"
+  },
+  {
+   "say": "Based on what you know about me, where would you say I'm strong and where am I weak?"
+  },
+  {
+   "heading": "Writing my standing instructions"
+  },
+  {
+   "say": "I want to write a short 'about me and how to answer me' note that you'll read in every chat. Interview me: ask me one question at a time, five in total, then turn my answers into that note. Start with question one only."
+  },
+  {
+   "say": "1) I'm Dana, made up for this test: I run IT for a 40-person dental group. 2) I mostly use you for scripts and explaining vendor docs. 3) Short bullet answers, code in blocks. 4) I hate long intros and hedging. 5) Always end with the one thing I should do next. Write the note now."
+  },
+  {
+   "heading": "Does it remember?"
+  },
+  {
+   "remember": "Dana prefers short bullet answers and wants one next step at the end."
+  },
+  {
+   "instructions": "About me: Dana, IT lead for a 40-person dental group. I use you for scripts and for explaining vendor documentation. Answer in short bullets, code in blocks, no long intros or hedging. End with the single next thing I should do."
+  },
+  {
+   "new": "New chat with my settings"
+  },
+  {
+   "say": "What do you know about me so far?"
+  },
+  {
+   "say": "I'm stuck on what to learn next for work. Any ideas?"
+  }
+ ]
+}
